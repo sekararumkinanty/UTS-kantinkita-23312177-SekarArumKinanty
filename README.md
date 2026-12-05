@@ -26,4 +26,17 @@ KantinKita merupakan aplikasi yang dibuat untuk memudahkan kegiatan di kantin, m
 
 # Cara Menggunakan Repository
 Repository ini digunakan untuk menyimpan dokumentasi dan mencatat perkembangan proyek KantinKita. Setiap perubahan dapat dicatat melalui commit dan push, sedangkan kebutuhan fitur dicatat menggunakan GitHub Issue.
+
+## Cara Menggunakan Repository
+
+1. Clone repository KantinKita ke komputer.
+2. Buka folder repository menggunakan VS Code.
+3. Baca dokumentasi pada folder docs untuk mengetahui fitur dan kebutuhan KantinKita.
+4. Gunakan dokumentasi tersebut sebagai panduan pengembangan aplikasi KantinKita.
+
+## Struktur Berkas
+
+- README.md: Berisi informasi utama tentang proyek KantinKita.
+- docs/: Berisi dokumentasi visi produk, ruang lingkup, profil pengguna, kebutuhan, dan user stories.
+
 # UTS-kantinkita-23312177-SekarArumKinanty
